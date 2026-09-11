@@ -3,22 +3,68 @@
 
 <p align="center">
   <strong>DÉFENSE • FORMATION • AGENTS CYBERSEC</strong><br />
-  Passionné par la cybersécurité défensive, la formation et la protection des systèmes.
+  Co-fondateur de <a href="https://caenhackyou.fr"><strong>CaenHackYou</strong></a> — j'aide à apprendre la cybersécurité par la pratique.
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Karlblock&style=flat&color=red" alt="Compteur de visiteurs" />
-  <img src="https://img.shields.io/badge/Focus-Defensive%20Security-blue?style=flat" />
-  <img src="https://img.shields.io/badge/Mission-Education%20&%20Protection-green?style=flat" />
+  <img src="https://img.shields.io/badge/Focus-Defensive%20Security-blue?style=flat" alt="Focus Defensive Security" />
+  <img src="https://img.shields.io/badge/Mission-Education%20&%20Protection-green?style=flat" alt="Mission Education & Protection" />
 </p>
+
+---
+
+## 🎓 CaenHackYou Academy
+
+<p align="center">
+  <a href="https://academy.caenhackyou.fr">
+    <img src="46c2fbfb53af8ac5d4d2d888508874fe.png" alt="CaenHackYou" width="150" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>[ DES FONDATIONS À LA CYBERSÉCURITÉ, PAR LA PRATIQUE ]</strong>
+</p>
+
+<p align="center">
+  <a href="https://academy.caenhackyou.fr"><img src="https://img.shields.io/badge/Commencer%20sur%20l'Academy-academy.caenhackyou.fr-00C853?style=for-the-badge&logo=bookstack&logoColor=white" alt="CaenHackYou Academy" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Domaines-19-blue?style=flat-square" alt="19 domaines" />
+  <img src="https://img.shields.io/badge/Cours-130%2B-blue?style=flat-square" alt="130+ cours" />
+  <img src="https://img.shields.io/badge/Labs-guidés-blue?style=flat-square" alt="Labs guidés" />
+  <img src="https://img.shields.io/badge/QCM-corrigés-blue?style=flat-square" alt="QCM corrigés" />
+  <img src="https://img.shields.io/badge/Certification-vérifiable-blue?style=flat-square" alt="Certification vérifiable" />
+</p>
+
+L'**Academy de CaenHackYou** propose des **cours structurés**, des **labs guidés**, des **QCM corrigés** et une **certification vérifiable**. Chaque domaine va de la théorie à la pratique, au standard « vrai cours », et ta progression te suit d'un appareil à l'autre.
+
+| Pilier | Domaines |
+| --- | --- |
+| 🧱 **Fondations** | [Mise en route](https://academy.caenhackyou.fr/docs/demarrage) · [Système & Shell](https://academy.caenhackyou.fr/docs/systeme) · [Réseau](https://academy.caenhackyou.fr/docs/reseau) · [Web & HTTP](https://academy.caenhackyou.fr/docs/web) · [Windows & AD](https://academy.caenhackyou.fr/docs/windows) |
+| 🧮 **Bases techniques** | [Mathématiques](https://academy.caenhackyou.fr/docs/maths) · [Informatique](https://academy.caenhackyou.fr/docs/informatique) · [Python](https://academy.caenhackyou.fr/docs/python) · [Git](https://academy.caenhackyou.fr/docs/git) |
+| 🔐 **Cybersécurité** | [Cryptographie](https://academy.caenhackyou.fr/docs/crypto) · [Sécurité offensive](https://academy.caenhackyou.fr/docs/securite-offensive) · [Sécurité défensive](https://academy.caenhackyou.fr/docs/securite-defensive) · [Forensique](https://academy.caenhackyou.fr/docs/forensique) |
+| ⚙️ **DevSecOps & Cloud** | [DevSecOps](https://academy.caenhackyou.fr/docs/devsecops) · [CI/CD](https://academy.caenhackyou.fr/docs/cicd) · [Conteneurs & Kubernetes](https://academy.caenhackyou.fr/docs/conteneurs) · [Infrastructure as Code](https://academy.caenhackyou.fr/docs/iac) · [Observabilité](https://academy.caenhackyou.fr/docs/observabilite) |
+| 🤖 **IA** | [IA & Machine Learning](https://academy.caenhackyou.fr/docs/ia) |
+
+<p align="center">
+  <a href="https://academy.caenhackyou.fr/parcours"><img src="https://img.shields.io/badge/Choisir%20un%20parcours-→-00C853?style=for-the-badge" alt="Choisir un parcours" /></a>
+  <a href="https://ctf.caenhackyou.fr"><img src="https://img.shields.io/badge/CTF-ctf.caenhackyou.fr-red?style=for-the-badge&logo=hackthebox&logoColor=white" alt="CTF CaenHackYou" /></a>
+  <a href="https://discord.gg/PtGJeV5Rra"><img src="https://img.shields.io/badge/Discord-Rejoindre-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord CaenHackYou" /></a>
+  <a href="https://caenhackyou.fr"><img src="https://img.shields.io/badge/Site-caenhackyou.fr-blue?style=for-the-badge" alt="caenhackyou.fr" /></a>
+</p>
+
+> **CaenHackYou** est une association loi 1901 de cybersécurité basée à Caen : Academy, CTF, événements, formations et partage de connaissances.
 
 ---
 
 ## About me
 
+- Co-fondateur de [CaenHackYou](https://caenhackyou.fr), l'association derrière l'[Academy](https://academy.caenhackyou.fr)
 - Cybersécurité défensive & blue team
+- Certifié **HTB CJCA** & **TryHackMe PT1**
 - Membre actif sur les plateformes CTF
-- Co-fondateur de [CaenHackYou](https://caenhackyou.fr), association cyber à Caen
 
 ---
 
@@ -67,24 +113,6 @@
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
-
----
-
-## CaenHackYou
-
-<p align="center">
-  <a href="https://caenhackyou.fr">
-    <img src="46c2fbfb53af8ac5d4d2d888508874fe.png" alt="CaenHackYou" width="150" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://caenhackyou.fr">
-    <img src="https://img.shields.io/badge/CaenHackYou-caenhackyou.fr-blue?style=for-the-badge" />
-  </a>
-</p>
-
-> Association de cybersécurité basée à Caen. Événements, CTF, formations et partage de connaissances.
 
 ---
 
