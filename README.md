@@ -35,10 +35,26 @@
 ## Certifications
 
 <p align="center">
+  <a href="https://profile.hackthebox.com/profile/019c77e4-32b9-72a5-b8fb-67e3badb33a6/certificate/HTBCERT-1A500876E5">
+    <img src="https://img.shields.io/badge/HackTheBox-CJCA%20Junior%20Cybersecurity%20Associate-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=white" alt="HTB CJCA" />
+  </a>
+  <a href="https://assets.tryhackme.com/certification-certificate/69d8bcbd50b8d047ac449c67.pdf">
+    <img src="https://img.shields.io/badge/TryHackMe-PT1%20Junior%20Penetration%20Tester-darkred?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe PT1" />
+  </a>
   <a href="https://www.credly.com/badges/8d26882f-f7d6-4893-9b56-0232c234249f/public_url">
-    <img src="https://img.shields.io/badge/TryHackMe-Cyber%20Security%20101%20(SEC1)-darkred?style=for-the-badge&logo=tryhackme&logoColor=white" />
+    <img src="https://img.shields.io/badge/TryHackMe-Cyber%20Security%20101%20(SEC1)-darkred?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe SEC1" />
+  </a>
+  <a href="https://certificate.bcdiploma.com/check/7459FAE10645889A2B3E8EEAA078C033F33E4E17B3B2620DD8C3AAB1D27504D9ZUJ0eHZ3NUNjODV4cnhjT0NIVUMycUZSbElxU3FwQnJJZkJ6U28ydVc3ZlYxQXBQ">
+    <img src="https://img.shields.io/badge/Alyra-Projet%20d%27innovation%20(RS5326)-4B5BD6?style=for-the-badge&logo=bookstack&logoColor=white" alt="Alyra RS5326" />
   </a>
 </p>
+
+| Certification | Organisme | Date |
+| --- | --- | --- |
+| [CJCA – Certified Junior Cybersecurity Associate](https://profile.hackthebox.com/profile/019c77e4-32b9-72a5-b8fb-67e3badb33a6/certificate/HTBCERT-1A500876E5) | Hack The Box | Avril 2026 |
+| [PT1 – Junior Penetration Tester](https://assets.tryhackme.com/certification-certificate/69d8bcbd50b8d047ac449c67.pdf) | TryHackMe | Avril 2026 |
+| [SEC1 – Cyber Security 101](https://www.credly.com/badges/8d26882f-f7d6-4893-9b56-0232c234249f/public_url) | TryHackMe | — |
+| [Définir et mettre en œuvre un projet d'innovation (RS5326)](https://certificate.bcdiploma.com/check/7459FAE10645889A2B3E8EEAA078C033F33E4E17B3B2620DD8C3AAB1D27504D9ZUJ0eHZ3NUNjODV4cnhjT0NIVUMycUZSbElxU3FwQnJJZkJ6U28ydVc3ZlYxQXBQ) | Alyra – France Compétences | Août 2022 |
 
 ---
 
@@ -75,8 +91,8 @@
 ## Statistiques & Activité
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Karlblock&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karlblock&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="180"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Karlblock&theme=github_dark" alt="Statistiques GitHub" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Karlblock&theme=github_dark" alt="Langages principaux" height="180" />
 </p>
 
 ---
